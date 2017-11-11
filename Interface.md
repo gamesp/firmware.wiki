@@ -38,8 +38,20 @@ Letters upcase
 ### Cell types
 
 * "A" : smile
+
+![smile](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/smile.jpg)
 * "X" : wrong cell
+
+![disgust](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/disgust.jpg)
 * "O" : surprise
+
+![ok](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/ok.jpg)
 * "W" : wait
+
+![wait](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/wait.jpg)
 * "H" : home
+
+![logo](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/logo.jpg)
 * "Z" : sleep
+
+![sleep](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/sleep.jpg)
