@@ -30,12 +30,18 @@ Letters upcase
 
 "UD": didactic unit. Ex: "Free", "1", "2", "Zleep"
 
+"X": Coordenate X (integer) at the board
+
+"Y": Coordenate Y (integer) at the board
+
+"compass": Cardinal point pointing the front of robot. Values N(orth), S(outh), E(ast), W(est).
+
 "comands": String with the all of commands. Ex: "FFLFRB"
 
 "cell": Type of cell for each command. Ex: "AAWXWO"
 
 
-### Cell types
+### Cell type
 
 * "A" : smile
 
