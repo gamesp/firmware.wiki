@@ -45,19 +45,19 @@ Letters upcase
 
 * "A" : smile
 
-![smile](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/smile.jpg)
+![smile](https://github.com/gamesp/firmware-WS/blob/v2/images/smile.jpg)
 * "X" : wrong cell
 
-![disgust](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/disgust.jpg)
+![disgust](https://github.com/gamesp/firmware-WS/blob/v2/images/disgust.jpg)
 * "O" : surprise
 
-![ok](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/ok.jpg)
+![ok](https://github.com/gamesp/firmware-WS/blob/v2/images/ok.jpg)
 * "W" : wait
 
-![wait](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/wait.jpg)
+![wait](https://github.com/gamesp/firmware-WS/blob/v2/images/wait.jpg)
 * "H" : home
 
-![logo](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/logo.jpg)
+![logo](https://github.com/gamesp/firmware-WS/blob/v2/images/logo.jpg)
 * "Z" : sleep
 
-![sleep](https://github.com/gamesp/firmware-WS/blob/onlyAP/images/sleep.jpg)
+![sleep](https://github.com/gamesp/firmware-WS/blob/v2/images/sleep.jpg)
